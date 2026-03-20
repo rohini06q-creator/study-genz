@@ -1,0 +1,9 @@
+{
+  "apps": [
+    {
+      "name": "AI Study Planner",
+      "path": "expo",
+      "framework": "react-native"
+    }
+  ]
+}
